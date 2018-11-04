@@ -1,0 +1,21 @@
+In the beginning the world (name here) was a peaceful balanced world. There were people and animal-people living in harmony. The animal-people were adept at magic, a skill only few humans could master, and used their magic to help humans plan out crop harvesting and other useful things. As for language, everyone had settled on a fairly strict dialect of Toki Pona that has minimal variations from pu. The planet was in balance and everyone was living happily. 
+
+One day, a group started to emerge from the human side. A group that started to fear the animal-people and their peaceful magic. The fact that not every human could perform the magic spells was used to cast doubt on the magic as a whole. Tensions rose as particularly racist people imprisoned animal-people in order to use them for their magic. The land was slowly falling into the hands of chaos.
+
+The gods and spirits of the world would not let this be, and decided to intervene in the form of a man. A man named Logjis, the logical one. Logjis offered the people a solution. A new language to speak, write and think in called Lojban, the logical language.
+
+The language of the people had very little precision. Words such as "sona" could mean a number of things, not to mention the lack of precision between "want" and "need" with "wile". People had to clarify everything in many sentences and it made it hard to understand written text.
+
+Lojban changed this. People no longer had to guess where compound descriptors ended and verbs began. Everything was clearly marked and easy to understand. Sub-clauses had optional terminators (which people used for a long time before eliding them, even vocally) and there was no ambiguity as to what meant what.
+
+This had a side effect of completely cutting people off from the linguistic roots needed for magic. The magic of the gods and spirits functioned off of the vague nature of their language because the language wasn't focused on at all. The gods and spirits focused on the thoughts of the magicians to know what actions they wanted to be done and in what detail. The language didn't need to be able to express these things because they didn't actually need to be expressed. Logjis argued that the people didn't need the connection to the gods and spirits because less than half of people could use it. The people agreed and started to follow him.
+
+Over time, animal-people were drawn out of the cities more and more, the society that once accepted them as equals now shunning them as inhuman outsiders. Animal-people had a hard time with Lojban initially because there were so few people willing to help them learn it. They kept the language of old alive, speaking it with eachother whenever specifics weren't needed. 
+
+Mai\ I was thinking a much more chaotic magic system. Maybe having it literally do what the practitioner intends, as long as the spirits you're getting the real magical power from are willing to deal with the consequences of your actions. It would change the question from "what is possible with magic" to "what can you get away with using magic". But, as a side effect of this, you really are at the mercy of whatever spirit you are drawing the power from. I've been playing with the explanation that toki pona is the language of magic because it is the focusing mechanism that allows spirits to collaborate with humans.
+
+## Questions
+
+Should Logjis have stepped in to prevent a ?K class end of the world scenario? Could he have stopped a bunch of animal-people from creating a magical device that would give people magic? (Plot point of some random guy who they test this on being the protagonist or some mood vignette? See Mood Vignette: Unwilling Subject...)
+
+The main plot point for a story could be a person who uncovers a magic spell from old and uncovers the old language as well as their natural ability for magic. Maybe the main character is actually an animal-person that was spooped into looking like a normal human? Some kind of long-play race conversion thing to attempt to completely erase animal-people's magic from the planet because the animal-people body form is more naturally inclined to discover their magical talents naturally? 
