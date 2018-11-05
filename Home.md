@@ -1,1 +1,1 @@
-ni'o ti cu stuuiki la lojkamjikcas
+ni'o ti cu stuuiki la logji be kamjikcas
